@@ -1,6 +1,6 @@
 # ✨ Faqeha Noor
 
-\<h3 align="center">🤖 Agentic AI Engineer | Open-Source Contributor\</h3>
+<h3 align="center">🤖 Agentic AI Engineer | Open-Source Contributor\</h3>
 
 \<p align="center">
 &#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=F5C542&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Agents;Exploring+the+World+of+Agentic+AI;Creating+with+MCP+%26+LLMs;Turning+Ideas+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=F5C542\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+AI+Agents;Exploring+the+World+of+Agentic+AI;Creating+with+MCP+%26+LLMs;Turning+Ideas+Into+Intelligent+Solutions)" />
