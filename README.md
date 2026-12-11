@@ -1,6 +1,6 @@
 \<!-- ═══════════════ PREMIUM HERO SECTION ═══════════════ -->
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/✦%20OPEN%20SOURCE%20CONTRIBUTOR-181818?style=flat-square&labelColor=181818](https://img.shields.io/badge/✦%20OPEN%20SOURCE%20CONTRIBUTOR-181818?style=flat-square\&labelColor=181818)" />
 \</p>
 
@@ -40,7 +40,7 @@
 
 \<br/>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=F5C542&height=2&section=header&width=100%](https://capsule-render.vercel.app/api?type=rect\&color=F5C542\&height=2\&section=header\&width=100%)" width="85%" alt="" />
 \</p>
 
