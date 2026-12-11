@@ -1,20 +1,27 @@
  <div align="center">
 
-<!-- PREMIUM HERO -->
+<!-- ═════════════════════ PREMIUM HERO ═════════════════════ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:29200B,100:F5C542&height=190&section=header&text=FAQEHA%20NOOR&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=AGENTIC%20AI%20ENGINEER%20%7C%20OPEN-SOURCE%20CONTRIBUTOR&descSize=14&descAlignY=63&descColor=FFF2C2" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:29200B,100:F5C542&height=200&section=header&text=FAQEHA%20NOOR&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=FDE%20DEVELOPER%20%7C%20AGENTIC%20AI%20%7C%20OPEN-SOURCE%20CONTRIBUTOR&descSize=13&descAlignY=62&descColor=FFF2C2" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=F5C542&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Systems;Engineering+MCP+Applications;Exploring+LLMs+%26+Agentic+Workflows;Turning+Ideas+Into+Real+Solutions" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=F5C542&center=true&vCenter=true&width=700&lines=FDE+Developer;Building+Intelligent+AI+Systems;Engineering+MCP+Applications;Exploring+Agentic+AI+%26+LLMs;Turning+Ideas+Into+Real+Solutions" />
 
-<br/>
+<br/><br/>
 
-<a href="https://github.com/faqehanoor"><img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=F5C542" /></a>
-<a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/"><img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=F5C542" /></a>
-<a href="mailto:faqehanoor022@gmail.com"><img src="https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=F5C542" /></a>
+<a href="https://github.com/faqehanoor">
+<img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=F5C542" />
+</a>
+<a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/">
+<img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=F5C542" />
+</a>
+<a href="mailto:faqehanoor022@gmail.com">
+<img src="https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=F5C542" />
+</a>
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/BASED%20IN-PAKISTAN-F5C542?style=flat-square&labelColor=181818" />
+<img src="https://img.shields.io/badge/ROLE-FDE%20DEVELOPER-F5C542?style=flat-square&labelColor=181818" />
 <img src="https://img.shields.io/badge/FOCUS-AGENTIC%20AI-F5C542?style=flat-square&labelColor=181818" />
 <img src="https://img.shields.io/badge/MINDSET-ALWAYS%20LEARNING-F5C542?style=flat-square&labelColor=181818" />
 
@@ -24,16 +31,19 @@
 
 ## ✦ 01 — ABOUT ME
 
-Hi, I'm **Faqeha Noor** — an aspiring Agentic AI Engineer passionate about building intelligent applications and exploring the future of AI-powered software.
+Hi, I'm **Faqeha Noor** — an **FDE Developer** passionate about building intelligent AI-powered applications and modern software solutions.
 
-My interests lie at the intersection of artificial intelligence, software engineering, and emerging technologies.
+I work at the intersection of AI engineering, software development, and agentic technologies, exploring how intelligent systems can solve practical problems.
 
-I enjoy turning complex ideas into practical solutions through experimentation, engineering, and continuous learning.
+My journey is driven by curiosity, continuous experimentation, and a passion for turning ideas into working solutions.
+
+**What I work on:**
 
 - Building AI-powered applications and intelligent agents.
 - Developing MCP servers, tools, and integrations.
 - Exploring LLMs, context engineering, and agentic workflows.
-- Creating modern and responsive web experiences.
+- Creating modern and responsive web applications.
+- Working with APIs, databases, and cloud technologies.
 - Contributing to open-source projects.
 
 <div align="center">
@@ -62,9 +72,10 @@ I enjoy turning complex ideas into practical solutions through experimentation, 
 
 <br/>
 
-<img src="https://img.shields.io/badge/AGENTIC_AI-181818?style=for-the-badge&labelColor=F5C542" />
-<img src="https://img.shields.io/badge/MCP_ENGINEERING-181818?style=for-the-badge&labelColor=F5C542" />
-<img src="https://img.shields.io/badge/LLM_APPLICATIONS-181818?style=for-the-badge&labelColor=F5C542" />
+<img src="https://img.shields.io/badge/FDE%20DEVELOPMENT-181818?style=for-the-badge&labelColor=F5C542" />
+<img src="https://img.shields.io/badge/AGENTIC%20AI-181818?style=for-the-badge&labelColor=F5C542" />
+<img src="https://img.shields.io/badge/MCP%20ENGINEERING-181818?style=for-the-badge&labelColor=F5C542" />
+<img src="https://img.shields.io/badge/LLM%20APPLICATIONS-181818?style=for-the-badge&labelColor=F5C542" />
 
 </div>
 
@@ -76,32 +87,43 @@ I enjoy turning complex ideas into practical solutions through experimentation, 
 <tr>
 <td width="50%" valign="top">
 
-### ◈ Agentic AI
+### ◈ FDE Development
 
-Intelligent agents, AI-powered applications, and automated workflows designed to solve real-world problems.
+Building practical AI-powered solutions, integrating intelligent systems into real-world applications, and connecting technology with business needs.
 
 </td>
+<td width="50%" valign="top">
+
+### ◈ Agentic AI
+
+Exploring intelligent agents, multi-step workflows, tool calling, and AI-powered automation.
+
+</td>
+</tr>
+
+<tr>
 <td width="50%" valign="top">
 
 ### ◈ MCP Engineering
 
-Building Model Context Protocol applications that connect AI models with external tools and services.
+Building Model Context Protocol applications that connect AI models with external tools, services, and capabilities.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ◈ Web Engineering
 
-Developing responsive interfaces and modern web applications with clean, practical experiences.
+Developing responsive interfaces, modern applications, and practical digital experiences.
 
 </td>
-<td width="50%" valign="top">
+</tr>
+
+<tr>
+<td colspan="2" valign="top">
 
 ### ◈ Open Source
 
-Exploring, contributing, collaborating, and sharing knowledge with the developer community.
+Learning in public, contributing to projects, collaborating with developers, and sharing knowledge with the community.
 
 </td>
 </tr>
@@ -137,6 +159,7 @@ Exploring, contributing, collaborating, and sharing knowledge with the developer
 <img src="https://img.shields.io/badge/02-EXPLORE-181818?style=for-the-badge&labelColor=F5C542" />
 <img src="https://img.shields.io/badge/03-BUILD-181818?style=for-the-badge&labelColor=F5C542" />
 <img src="https://img.shields.io/badge/04-INNOVATE-181818?style=for-the-badge&labelColor=F5C542" />
+<img src="https://img.shields.io/badge/05-CONTRIBUTE-181818?style=for-the-badge&labelColor=F5C542" />
 
 <br/><br/>
 
@@ -148,17 +171,25 @@ I believe the best way to understand technology is to build with it, experiment 
 
 ---
 
+<!-- ═════════════════════ FOOTER ═════════════════════ -->
+
 <div align="center">
 
 ## LET'S BUILD SOMETHING INTELLIGENT.
 
-<a href="https://github.com/faqehanoor">GitHub</a> ·
-<a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/">LinkedIn</a> ·
+*Ideas are everywhere. Let's engineer what comes next.*
+
+<br/>
+
+<a href="https://github.com/faqehanoor">GitHub</a>
+&nbsp; · &nbsp;
+<a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/">LinkedIn</a>
+&nbsp; · &nbsp;
 <a href="mailto:faqehanoor022@gmail.com">Email</a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=faqehanoor&label=PROFILE+VISITORS&color=F5C542&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=faqehanoor&label=PROFILE%20VISITORS&color=F5C542&style=for-the-badge" />
 
 <br/><br/>
 
@@ -166,6 +197,6 @@ I believe the best way to understand technology is to build with it, experiment 
 
 **© FAQEHA NOOR**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C542,50:29200B,100:111111&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C542,50:29200B,100:111111&height=110&section=footer" width="100%" />
 
 </div>
