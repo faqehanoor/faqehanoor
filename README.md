@@ -1,114 +1,107 @@
-# 👋 Hey, I'm Faqeha Noor
+# ✨ Faqeha Noor
 
-<h3 align="center">Agentic AI Engineer | Open-Source Contributor</h3>
+\<h3 align="center">🤖 Agentic AI Engineer | Open-Source Contributor\</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Agents;Exploring+Agentic+AI+%26+MCP;Turning+Ideas+Into+Intelligent+Solutions;Learning%2C+Building+%26+Contributing" alt="Typing SVG" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=F5C542&center=true&vCenter=true&width=650&lines=Building+Intelligent+AI+Agents;Exploring+the+World+of+Agentic+AI;Creating+with+MCP+%26+LLMs;Turning+Ideas+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=F5C542\&center=true\&vCenter=true\&width=650\&lines=Building+Intelligent+AI+Agents;Exploring+the+World+of+Agentic+AI;Creating+with+MCP+%26+LLMs;Turning+Ideas+Into+Intelligent+Solutions)" />
+\</p>
 
-<p align="center">
-  <a href="https://github.com/faqehanoor">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:faqehanoor022@gmail.com">
-    <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/FOCUSED_ON-Agentic_AI-F5C542?style=for-the-badge&labelColor=171717](https://img.shields.io/badge/FOCUSED_ON-Agentic_AI-F5C542?style=for-the-badge\&labelColor=171717)" />
+&#x20; \<img src="[https://img.shields.io/badge/BASED_IN-Pakistan-F5C542?style=for-the-badge&labelColor=171717](https://img.shields.io/badge/BASED_IN-Pakistan-F5C542?style=for-the-badge\&labelColor=171717)" />
+\</p>
 
----
-
-## ◈ About Me
-
-I'm a developer from **Pakistan 🇵🇰**, passionate about building intelligent applications and exploring the future of AI.
-
-My interests revolve around the intersection of software engineering, artificial intelligence, and autonomous systems.
-
-- 🤖 Exploring **Agentic AI & AI-powered workflows**
-- 🔌 Building with **Model Context Protocol (MCP)**
-- 🧠 Learning about LLMs, AI agents, and context engineering
-- 🌐 Developing modern web applications
-- 💙 Contributing to open-source projects
-- 🚀 Turning experimental ideas into practical solutions
-
-> My goal: Build technology that doesn't just respond, but intelligently takes action.
+\<p align="center">
+&#x20; \<a href="[https://github.com/faqehanoor](https://github.com/faqehanoor)">\<img src="[https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=F5C542](https://img.shields.io/badge/GitHub-171717?style=for-the-badge\&logo=github\&logoColor=F5C542)" />\</a>
+&#x20; \<a href="[https://www.linkedin.com/in/faqeha-noor-2b5a4a254/](https://www.linkedin.com/in/faqeha-noor-2b5a4a254/)">\<img src="[https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge&logo=linkedin&logoColor=F5C542](https://img.shields.io/badge/LinkedIn-171717?style=for-the-badge\&logo=linkedin\&logoColor=F5C542)" />\</a>
+&#x20; \<a href="mailto\:faqehanoor022\@gmail.com">\<img src="[https://img.shields.io/badge/Email-171717?style=for-the-badge&logo=gmail&logoColor=F5C542](https://img.shields.io/badge/Email-171717?style=for-the-badge\&logo=gmail\&logoColor=F5C542)" />\</a>
+\</p>
 
 ---
 
-## ◈ Technologies & Tools
+## 🟡 A Little About Me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,tailwind,html,css,nodejs,git,github,vscode&perline=6" />
-</p>
+Hey! I'm Faqeha Noor, a developer passionate about the intersection of **Artificial Intelligence, software engineering, and intelligent systems.**
 
-### AI & Development Interests
+I enjoy transforming ideas into practical solutions and exploring how AI can make technology more capable, useful, and accessible.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Agentic_AI-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MCP-0F172A?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/LLMs-1D4ED8?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI_Workflows-3B82F6?style=for-the-badge" />
-</p>
+- 🤖 Building and exploring Agentic AI systems
+- 🔌 Developing MCP servers and AI integrations
+- 🧠 Exploring LLMs and context engineering
+- 🌐 Creating modern web experiences
+- 🌍 Contributing to open-source projects
+- 🚀 Constantly learning, experimenting, and building
 
----
-
-## ◈ What I'm Building
-
-| Area | Focus |
-|---|---|
-| 🤖 Agentic AI | Intelligent agents and autonomous workflows |
-| 🔌 MCP Development | Connecting AI models with external tools and services |
-| 🌐 Web Engineering | Responsive and modern web applications |
-| 🧠 AI Engineering | LLMs, prompting, and context engineering |
-| 🌍 Open Source | Building, learning, and contributing to developer communities |
+\<p align="center">
+&#x20; \<i>"Think beyond prompts. Build systems that can act."\</i>
+\</p>
 
 ---
 
-## ◈ GitHub Analytics
+## ⚡ My Tech Universe
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=faqehanoor&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faqehanoor&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,tailwind,nodejs,html,css,git,github,vscode&perline=6](https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,tailwind,nodejs,html,css,git,github,vscode\&perline=6)" />
+\</p>
 
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=faqehanoor&theme=tokyonight&hide_border=true" />
-</p>
+### 🧠 AI & Emerging Technologies
 
----
-
-## ◈ Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/faqehanoor/faqehanoor/output/github-contribution-grid-snake-blue.svg" alt="Contribution Snake Animation" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Agentic_AI-F5C542?style=flat-square&labelColor=171717](https://img.shields.io/badge/Agentic_AI-F5C542?style=flat-square\&labelColor=171717)" />
+&#x20; \<img src="[https://img.shields.io/badge/Model_Context_Protocol-F5C542?style=flat-square&labelColor=171717](https://img.shields.io/badge/Model_Context_Protocol-F5C542?style=flat-square\&labelColor=171717)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-F5C542?style=flat-square&labelColor=171717](https://img.shields.io/badge/LLMs-F5C542?style=flat-square\&labelColor=171717)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-F5C542?style=flat-square&labelColor=171717](https://img.shields.io/badge/AI_Agents-F5C542?style=flat-square\&labelColor=171717)" />
+\</p>
 
 ---
 
-## ◈ Beyond Code
+## 🛠️ What I Love Building
 
-I believe great developers never stop being learners.
-
-I'm constantly experimenting with new ideas, exploring emerging technologies, and challenging myself to build things that make a difference.
-
-**Think. Build. Experiment. Contribute. Repeat.**
+\<table> \<tr> \<td width="50%"> \<h3 align="center">🤖 Agentic AI\</h3> \<p align="center">Intelligent agents, autonomous workflows, and AI-powered applications.\</p> \</td> \<td width="50%"> \<h3 align="center">🔌 MCP Engineering\</h3> \<p align="center">Connecting AI models with tools, services, and real-world systems.\</p> \</td> \</tr> \<tr> \<td width="50%"> \<h3 align="center">🌐 Web Engineering\</h3> \<p align="center">Modern, responsive, and user-focused digital experiences.\</p> \</td> \<td width="50%"> \<h3 align="center">🌍 Open Source\</h3> \<p align="center">Learning in public, sharing knowledge, and contributing to projects.\</p> \</td> \</tr> \</table>
 
 ---
 
-## ◈ Let's Connect
+## 📊 GitHub Insights
 
-<p align="center">
-  <a href="https://github.com/faqehanoor">GitHub</a> •
-  <a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/">LinkedIn</a> •
-  <a href="mailto:faqehanoor022@gmail.com">Email</a>
-</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=faqehanoor&show_icons=true&theme=dark&bg_color=171717&title_color=F5C542&icon_color=F5C542&text_color=FFF8E7&hide_border=true](https://github-readme-stats.vercel.app/api?username=faqehanoor\&show_icons=true\&theme=dark\&bg_color=171717\&title_color=F5C542\&icon_color=F5C542\&text_color=FFF8E7\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faqehanoor&layout=compact&theme=dark&bg_color=171717&title_color=F5C542&text_color=FFF8E7&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faqehanoor\&layout=compact\&theme=dark\&bg_color=171717\&title_color=F5C542\&text_color=FFF8E7\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=faqehanoor&label=PROFILE%20VISITORS&color=2563EB&style=flat-square" />
-</p>
+\<p align="center">
+&#x20; \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=faqehanoor&background=171717&ring=F5C542&fire=F5C542&currStreakLabel=F5C542&sideLabels=FFF8E7&currStreakNum=FFF8E7&sideNums=FFF8E7&dates=AAAAAA&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=faqehanoor\&background=171717\&ring=F5C542\&fire=F5C542\&currStreakLabel=F5C542\&sideLabels=FFF8E7\&currStreakNum=FFF8E7\&sideNums=FFF8E7\&dates=AAAAAA\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <b>Building the future, one intelligent system at a time. 💙</b>
-</p>
+---
+
+## 🐍 My Contribution Journey
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/faqehanoor/faqehanoor/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/faqehanoor/faqehanoor/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" />
+\</p>
+
+---
+
+## 💛 Beyond the Code
+
+I believe innovation starts with curiosity.
+
+Every experiment, every challenge, and every project is another opportunity to learn something new.
+
+**Dream boldly. Build intelligently. Contribute meaningfully.**
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/faqehanoor](https://github.com/faqehanoor)">GitHub\</a> \&nbsp; ✦ \&nbsp;
+&#x20; \<a href="[https://www.linkedin.com/in/faqeha-noor-2b5a4a254/](https://www.linkedin.com/in/faqeha-noor-2b5a4a254/)">LinkedIn\</a> \&nbsp; ✦ \&nbsp;
+&#x20; \<a href="mailto\:faqehanoor022\@gmail.com">Email\</a>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=faqehanoor&label=PROFILE+VISITORS&color=F5C542&style=for-the-badge](https://komarev.com/ghpvc/?username=faqehanoor\&label=PROFILE+VISITORS\&color=F5C542\&style=for-the-badge)" />
+\</p>
+
+\<h3 align="center">💛 Building Intelligent Futures, One Project at a Time.\</h3>
