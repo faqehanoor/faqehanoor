@@ -152,4 +152,20 @@ I believe the best way to understand technology is to build with it, experiment 
 
 ## LET'S BUILD SOMETHING INTELLIGENT.
 
-<a href="https://github.com/faq
+<a href="https://github.com/faqehanoor">GitHub</a> ·
+<a href="https://www.linkedin.com/in/faqeha-noor-2b5a4a254/">LinkedIn</a> ·
+<a href="mailto:faqehanoor022@gmail.com">Email</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=faqehanoor&label=PROFILE+VISITORS&color=F5C542&style=for-the-badge" />
+
+<br/><br/>
+
+<sub>Designed with curiosity. Engineered with purpose.</sub>
+
+**© FAQEHA NOOR**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F5C542,50:29200B,100:111111&height=100&section=footer" width="100%" />
+
+</div>
