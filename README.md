@@ -1,23 +1,13 @@
-```html
-<!-- ═══════════════ FAQEHA NOOR | GITHUB HERO ═══════════════ -->
+<!-- FAQEHA NOOR — PROFILE HERO -->
 
 <p align="center">
-  <img
-    src="./assets/faqeha-banner.png"
-    alt="Faqeha Noor — FDE Developer and Agentic AI Engineer"
-    width="100%"
-  />
+  <img src="./assets/faqeha-banner.png" alt="Faqeha Noor — FDE Developer | Agentic AI Engineer" width="100%" />
 </p>
 
-<h2 align="center">Building Intelligent Solutions with AI</h2>
+<h2 align="center">FDE Developer | Agentic AI Engineer</h2>
 
 <p align="center">
-  Exploring Agentic AI, MCP, LLMs, and modern software engineering.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/OPEN--SOURCE-CONTRIBUTOR-F5C542?style=for-the-badge&labelColor=181818" />
-  <img src="https://img.shields.io/badge/BASED_IN-PAKISTAN-F5C542?style=for-the-badge&labelColor=181818" />
+  Building intelligent solutions with AI, MCP and LLMs.
 </p>
 
 <p align="center">
@@ -28,5 +18,8 @@
   <a href="mailto:faqehanoor022@gmail.com">Email</a>
 </p>
 
-<!-- ═════════════════════════════════════════════════════════ -->
-```
+<p align="center">
+  <b>OPEN-SOURCE CONTRIBUTOR</b>
+</p>
+
+<hr/>
